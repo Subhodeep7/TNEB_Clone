@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+Tamil:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', 'Noto Sans Tamil', system-ui, sans-serif;
+  --color-primary-50: #e6f3f8;
+  --color-primary-100: #b3dced;
+  --color-primary-200: #80c5e2;
+  --color-primary-300: #4daed7;
+  --color-primary-400: #1a97cc;
+  --color-primary-500: #006699;
+  --color-primary-600: #005580;
+  --color-primary-700: #004466;
+  --color-primary-800: #00334d;
+  --color-primary-900: #002233;
+  --color-teal-50: #e6f7f9;
+  --color-teal-100: #b3e8ee;
+  --color-teal-200: #80d9e3;
+  --color-teal-300: #4dcad8;
+  --color-teal-400: #1abbcd;
+  --color-teal-500: #00809d;
+  --color-teal-600: #006a83;
+  --color-teal-700: #005469;
+  --color-teal-800: #003e4f;
+  --color-teal-900: #002835;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #f0f4f8;
+  color: #1a202c;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0px 1000px white inset !important;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse-gentle {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.4s ease-out forwards;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.5s ease-out forwards;
+}
+
+.animate-pulse-gentle {
+  animation: pulse-gentle 2s ease-in-out infinite;
+}
